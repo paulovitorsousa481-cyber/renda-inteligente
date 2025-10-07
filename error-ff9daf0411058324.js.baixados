@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[8039],{24735:(e,r,s)=>{Promise.resolve().then(s.bind(s,50960))},50960:(e,r,s)=>{"use strict";s.r(r),s.d(r,{default:()=>_});var l=s(95155);let _=()=>(0,l.jsx)("div",{children:"Global error"})}},e=>{e.O(0,[8441,1255,7358],()=>e(e.s=24735)),_N_E=e.O()}]);
